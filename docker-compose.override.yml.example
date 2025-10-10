@@ -1,0 +1,27 @@
+# Docker Compose Override Example
+# Copy this to docker-compose.override.yml for local development overrides
+# This file will be automatically loaded by docker-compose
+
+version: '3.8'
+
+services:
+  app:
+    # Override for development with auto-reload
+    command: flask run --host=0.0.0.0 --port=5000 --reload
+    volumes:
+      # Mount source code for live reloading
+      - ./app:/app
+      - ./config:/config
+      - ./migrations:/migrations
+    environment:
+      - FLASK_DEBUG=1
+
+  postgres:
+    # Expose postgres for local development tools
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+
+  redis:
+    # Expose redis for local development tools
+    ports:
+      - "${REDIS_PORT:-6379}:6379"
