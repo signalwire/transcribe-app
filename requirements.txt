@@ -31,7 +31,7 @@ python-dotenv==1.0.0
 
 # Utilities
 requests==2.31.0
-marshmallow==3.20.1
+marshmallow==3.26.2
 python-dateutil==2.8.2
 
 # Development
