@@ -24,7 +24,7 @@ twilio==8.10.3
 
 # Server
 gunicorn==21.2.0
-eventlet==0.33.3
+eventlet==0.40.3
 
 # Environment and Config
 python-dotenv==1.0.0
