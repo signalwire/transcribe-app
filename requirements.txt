@@ -27,7 +27,7 @@ gunicorn==21.2.0
 eventlet==0.33.3
 
 # Environment and Config
-python-dotenv==1.0.0
+python-dotenv==1.2.2
 
 # Utilities
 requests==2.31.0
