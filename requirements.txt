@@ -23,7 +23,7 @@ hiredis==2.2.3
 twilio==8.10.3
 
 # Server
-gunicorn==21.2.0
+gunicorn==22.0.0
 eventlet==0.33.3
 
 # Environment and Config
