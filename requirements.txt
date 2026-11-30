@@ -4,7 +4,7 @@ Flask-SQLAlchemy==3.1.1
 Flask-Migrate==4.0.5
 Flask-CORS==4.0.0
 Flask-SocketIO==5.3.5
-python-socketio[client]==5.10.0
+python-socketio[client]==5.16.2
 Flask-Bcrypt==1.0.1
 
 # Database
